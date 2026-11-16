@@ -60,7 +60,7 @@ month-scoped PDF report. Budgets are unique per month and category.
 
 ## Team Members
 
-CS25BT007 | Prateek Sangwan
-CS25BT046 | Arnav Rajmane
-CS25BT002 | Prerak Timbadiya
-CS25BT039 | Vedant Kurulekar
+| CS25BT007 | Prateek Sangwan |
+| CS25BT046 | Arnav Rajmane |
+| CS25BT002 | Prerak Timbadiya |
+| CS25BT039 | Vedant Kurulekar |
